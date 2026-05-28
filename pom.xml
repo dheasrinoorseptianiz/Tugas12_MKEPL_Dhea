@@ -1,0 +1,38 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+
+  <modelVersion>4.0.0</modelVersion>
+
+  <groupId>contohprojectmaven</groupId>
+  <artifactId>Tugas12_MKEPL_Dhea</artifactId>
+  <name>Tugas12_MKEPL_Dhea</name>
+  <version>0.3.5</version>
+
+  <dependencies>
+    <dependency>
+      <groupId>junit</groupId>
+      <artifactId>junit</artifactId>
+      <version>4.11</version>
+      <scope>test</scope>
+    </dependency>
+  </dependencies>
+
+  <distributionManagement>
+    <repository>
+      <id>github</id>
+      <name>GitHub Packages</name>
+      <url>https://maven.pkg.github.com/dheasrinoorseptianiz/Tugas12_MKEPL_Dhea</url>
+    </repository>
+  </distributionManagement>
+
+  <properties>
+    <maven.compiler.release>23</maven.compiler.release>
+
+    <sonar.organization>dheasrinoorseptianiz</sonar.organization>
+    <sonar.projectKey>dheasrinoorseptianiz_Tugas12_MKEPL_Dhea</sonar.projectKey>
+    <sonar.projectName>Tugas12_MKEPL_Dhea</sonar.projectName>
+    <sonar.host.url>https://sonarcloud.io</sonar.host.url>
+  </properties>
+
+</project>
